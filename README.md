@@ -1,16 +1,12 @@
-## Hi there 👋
+# Привет! Я Python-разработчик 👋
 
-<!--
-**MIGIWAY123/MIGIWAY123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Мои проекты:
+* **[Price Monitor](https://github.com/MIGIWAY123/price_monitor)** — Мониторинг цен (Scrapy, Grafana, Telegram).
+* **[Weather Dashboard](https://github.com/MIGIWAY123/weather-dashboard-fastapi)** — Сервис погоды на FastAPI.
+* **[Django App](https://github.com/MIGIWAY123/Django)** — Веб-приложение на классическом Django.
+* **[Translator Bot](https://github.com/MIGIWAY123/tranlater-bot)** — Асинхронный бот-переводчик.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Стек технологий:
+![Python](https://img.shields.io/badge/Python-3.10+-blue?style=flat&logo=python) 
+![Django](https://img.shields.io/badge/Django-5.0-green?style=flat&logo=django)
+![FastAPI](https://img.shields.io/badge/FastAPI-Framework-009688?style=flat&logo=fastapi)
