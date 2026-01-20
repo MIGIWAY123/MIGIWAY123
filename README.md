@@ -1,7 +1,7 @@
 # Привет! Я Python-разработчик 👋
 
 ### Мои проекты:
-* **[Price Monitor](https://github.com/MIGIWAY123/price_monitor)** — Мониторинг цен (Scrapy, Grafana, Telegram).
+* **[Price Monitor](https://github.com/MIGIWAY123/castore-price-monitor)** — Мониторинг цен (Scrapy, Grafana, Telegram).
 * **[Weather Dashboard](https://github.com/MIGIWAY123/weather-dashboard-fastapi)** — Сервис погоды на FastAPI.
 * **[Django App](https://github.com/MIGIWAY123/Django)** — Веб-приложение на классическом Django.
 * **[Translator Bot](https://github.com/MIGIWAY123/tranlater-bot)** — Асинхронный бот-переводчик.
